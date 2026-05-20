@@ -1,4 +1,4 @@
-CREATE TABLE contac_details (
+CREATE TABLE contact_details (
   id BIGSERIAL PRIMARY KEY,
   person_id BIGINT NOT NULL,
   contact_type VARCHAR(50) NOT NULL,

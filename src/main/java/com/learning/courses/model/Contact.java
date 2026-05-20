@@ -5,7 +5,7 @@ import lombok.Getter;
 import lombok.Setter;
 
 @Entity
-@Table(name = "contac_details")
+@Table(name = "contact_details")
 public class Contact {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
